@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Poppins', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  
+  .pt-safe-top {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  .border-3 {
+    border-width: 3px;
+  }
+  .bg-brand-red-surface {
+    background-color: #FDE4E5;
+  }
+  .text-brand-red {
+    color: #ED1C24;
+  }
+  .bg-brand-red {
+    background-color: #ED1C24;
+  }
+  .bg-brand-red-dark {
+    background-color: #C3171E;
+  }
+  .from-brand-red {
+    --tw-gradient-from: #ED1C24;
+  }
+  .to-brand-red-dark {
+    --tw-gradient-to: #C3171E;
+  }
+  .border-brand-red {
+    border-color: #ED1C24;
+  }
+}
